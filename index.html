@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Sharawani ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Poppins, sans-serif;
+    background:linear-gradient(135deg,#ff6a88,#ff99ac);
+    color:white;
+    text-align:center;
+}
+
+.card{
+    background:rgba(255,255,255,0.2);
+    padding:30px;
+    border-radius:25px;
+    width:90%;
+    max-width:520px;
+    backdrop-filter:blur(12px);
+    box-shadow:0 0 30px rgba(255,255,255,0.4);
+}
+
+h1{font-size:32px;}
+p{font-size:18px;line-height:1.6;}
+
+button{
+    padding:12px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:15px;
+    margin:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#yes{background:#00ffb3;}
+#no{background:#ff4f6d; position:relative;}
+
+button:hover{transform:scale(1.1);}
+</style>
+</head>
+
+<body>
+
+<div class="card" id="box">
+<h1>Hey Sharawani ❤️</h1>
+<p>
+Main Rujul hoon.  
+Simple sa ladka,  
+but jab se tum life me aayi ho  
+sab kuch special lagne laga hai.
+</p>
+
+<p>
+Ek chhota sa game khelte hain 😄  
+Ready?
+</p>
+
+<button onclick="next()">Next</button>
+</div>
+
+<script>
+let step = 0;
+const box = document.getElementById("box");
+
+function next(){
+step++;
+
+if(step===1){
+box.innerHTML = `
+<h1>Mini Puzzle 🧩</h1>
+<p>
+Fill in the blank 👇<br><br>
+Rujul + Sharawani = _____ ❤️
+</p>
+<button onclick="next()">Love</button>
+`;
+}
+
+else if(step===2){
+box.innerHTML = `
+<h1>Question ❤️</h1>
+<p>
+Sharawani, will you be mine?
+</p>
+<button id="yes" onclick="yes()">Yes</button>
+<button id="no">No</button>
+`;
+
+const no = document.getElementById("no");
+no.addEventListener("mouseover",()=>{
+no.style.left = Math.random()*200-100+"px";
+no.style.top  = Math.random()*200-100+"px";
+});
+}
+}
+
+function yes(){
+box.innerHTML = `
+<h1>She said YES 💖</h1>
+<p>
+You didn’t just say yes to a question,  
+you said yes to my care,  
+my loyalty,  
+and my forever.  
+
+<br><br>
+I promise—  
+main tumhe hamesha khush rakhunga,  
+har situation me tumhara saath dunga.  
+
+<br><br>
+This is Rujul, choosing you… always ❤️
+</p>
+`;
+}
+</script>
+
+</body>
+</html>
